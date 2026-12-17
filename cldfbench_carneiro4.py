@@ -1,14 +1,11 @@
 import re
 import pathlib
-import textwrap
 import collections
 import unicodedata
 
-from cldfbench import Dataset as BaseDataset
 
 from pydplace import DatasetWithSocieties
 from pydplace.dataset import data_schema
-from pycldf.sources import Sources
 
 REFS = collections.Counter()
 
